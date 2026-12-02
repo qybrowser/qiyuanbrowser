@@ -25,7 +25,7 @@
 
 ## 二、浏览器指纹检测结果
 
-以下为 **2026-09-15** 的测试记录：
+以下为 **2026-12-02** 的测试记录：
 
 | 检测平台 | 检测结果 |
 | --- | :---: |
@@ -34,10 +34,10 @@
 | [CreepJS](https://abrahamjuliot.github.io/creepjs/) | ✅ 通过 |
 | [FV.PRO Privacy Check](https://fv.pro/check-privacy/general) | ✅ 通过 |
 | [Fingerprint.com Demo](https://fingerprint.com/demo/) | ✅ 通过 |
-| [PixelScan](https://pixelscan.net/fingerprint-check) | ⚠️ 待优化 |
+| [PixelScan](https://pixelscan.net/fingerprint-check) | ✅ 通过 |
 | [IPHey](https://iphey.com/) | ⚠️ 待优化 |
 
-> 检测结果会受到浏览器版本、操作系统、网络代理、指纹配置以及检测网站规则更新的影响，仅代表测试时的结果，不构成持续通过保证。
+> 检测结果会受到浏览器版本、操作系统、网络代理、指纹配置以及检测网站规则更新的影响，仅代表测试时的结果，不构成持续通过保证。(最新内核联系作者获取)
 
 ## 三、快速开始
 
